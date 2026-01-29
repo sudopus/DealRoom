@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "OPUS_SERVICE_KEY": "_a3b6a697a1465fe663ef10f78748c36c94bc07efe66ef6da4fc6bcff013208ac635013682a9aa2f16d6b78793876326e",
+    "OPUS_WORKFLOW_ID": "<your-opus-workflow-id>",
+    "TRIGGER_DEAL_STAGE": "closedwon",
+    "HUBSPOT_PRIVATE_APP_TOKEN": "<your-hubspot-private-app-token>",
+    "HUBSPOT_BASE_URL": "https://api.hubapi.com"
+  }
+}
